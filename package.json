@@ -1,0 +1,51 @@
+{
+  "name": "evinly-mcp",
+  "version": "0.1.0",
+  "description": "Serveur MCP pour Evinly — analyse de conformité à la Loi Évin pour le marketing des boissons alcoolisées. Connecte Claude, Cursor et tout client MCP à l'API Evinly.",
+  "type": "module",
+  "bin": {
+    "evinly-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "evinly",
+    "loi-evin",
+    "compliance",
+    "conformite",
+    "alcool",
+    "claude",
+    "cursor"
+  ],
+  "author": "Evinly <ludovic@blackthornsdesign.com>",
+  "license": "MIT",
+  "homepage": "https://app.loievin.fr",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/blackthorns/evinly-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/blackthorns/evinly-mcp/issues"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.8.3"
+  }
+}
