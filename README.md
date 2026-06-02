@@ -68,7 +68,8 @@ Même principe : commande `npx -y evinly-mcp` avec la variable d'environnement `
 
 ## Limites
 
-- **30 analyses / heure** par clé API.
+- **150 analyses / mois** incluses (plan Premium) — au-delà : erreur `quota_exceeded`, réinitialisé le 1er du mois. (Entreprise : volume illimité.)
+- **30 analyses / heure** par clé API (protection anti-rafale).
 - Les résultats ne constituent pas un avis juridique et n'engagent pas la responsabilité d'Evinly. Données légales : API Légifrance (DILA), [Licence Ouverte Etalab 2.0](https://www.etalab.gouv.fr/).
 
 ## Licence
